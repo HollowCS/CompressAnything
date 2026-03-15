@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CompressAnything/CompressAnything.vcxproj" Id="adc3fa83-3b87-4524-8aea-6d6137356974">
+    <Deploy />
+  </Project>
+</Solution>
